@@ -1,5 +1,5 @@
 # Applied-Software-Packages-for-Finance_1
-# Financial Data Analysis & Portfolio Management System (HNX30)
+# Financial Data Analysis & Portfolio Management System 
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-red)
